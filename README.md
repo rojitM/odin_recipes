@@ -1,1 +1,1 @@
-# odin_recipes
+This Project includes the recipes for few of the dishes. It will showcase our skill of using html elements such as lists, links, images and others
